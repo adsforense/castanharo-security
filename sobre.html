@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sobre — Castanharo Security</title>
+<meta name="description" content="Conheça a Castanharo Security: consultoria em segurança da informação fundada com metodologia baseada em CIS Controls v8, foco em pentest, assessment e governança.">
+<link rel="canonical" href="https://castanharosecurity.com.br/sobre.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="/"><span class="mark"></span>CASTANHARO<span style="color:var(--text-dim)">_SECURITY</span></a>
+    <button class="mobile-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">MENU</button>
+    <nav class="main" id="mainNav">
+      <a href="/">Início</a>
+      <a href="/servicos.html">Serviços</a>
+      <a href="/sobre.html" class="active">Sobre</a>
+      <a href="/blog/">Blog</a>
+      <a href="/servicos.html#contato" class="btn">Solicitar assessment</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="first">
+    <div class="wrap">
+      <div class="eyebrow">Sobre</div>
+      <h1>Segurança tratada como método, não como sorte</h1>
+      <p class="lede" style="max-width:640px;">A Castanharo Security nasceu para resolver um problema simples de descrever e difícil de tolerar: empresas descobrindo suas falhas de segurança depois do incidente, não antes. Trabalhamos ao contrário — mapeando, testando e corrigindo antes que o risco vire manchete.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid-2">
+      <div>
+        <h2>Como trabalhamos</h2>
+        <p>Toda a nossa metodologia parte de um framework reconhecido — o CIS Controls v8 — em vez de checklist proprietário ou "melhores práticas" vagas. Isso significa que cada recomendação que fazemos pode ser rastreada a um controle específico, com nível de exigência (Implementation Group) calibrado ao porte real da sua empresa e à sensibilidade dos dados que ela trata.</p>
+        <p>Não vendemos pacote fechado. Cada assessment começa com o mesmo mapa — os 18 controles — mas a profundidade do trabalho segue o que o seu ambiente realmente precisa.</p>
+      </div>
+      <div>
+        <h2>Princípios</h2>
+        <ul style="color:var(--text-muted); padding-left:1.1em;">
+          <li style="margin-bottom:.8em;"><strong style="color:var(--text);">Rastreabilidade.</strong> Todo achado é mapeado a um controle específico do framework, não a uma opinião isolada.</li>
+          <li style="margin-bottom:.8em;"><strong style="color:var(--text);">Confidencialidade.</strong> Dado de cliente é tratado como se fosse nosso — com ou sem contrato formal já assinado.</li>
+          <li style="margin-bottom:.8em;"><strong style="color:var(--text);">Prioridade por risco.</strong> Corrigir o que mais expõe primeiro, não o que é mais barato de corrigir primeiro.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Fundador</div>
+        <h2>[Seu nome]</h2>
+      </div>
+      <div class="grid-2">
+        <p class="lede">CISO e consultor de segurança da informação, com experiência em governança, gestão de risco e resposta a incidentes. Fundou a Castanharo Security para levar a empresas de médio porte o mesmo rigor metodológico normalmente reservado a grandes corporações — sem o custo e a burocracia que isso costuma exigir.
+          <br><br><em style="color:var(--text-dim); font-size:.85rem;">[Edite este parágrafo com sua trajetória real: anos de experiência, setores atendidos, certificações relevantes.]</em>
+        </p>
+        <div class="card">
+          <h4 style="font-family:var(--font-mono); text-transform:uppercase; font-size:.8rem; color:var(--text-dim); letter-spacing:.08em;">Credenciais</h4>
+          <ul>
+            <li>[Certificação 1 — ex. CISSP, CISM, OSCP]</li>
+            <li>[Certificação 2]</li>
+            <li>[Anos de experiência em segurança/TI]</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Castanharo Security</h4>
+        <p style="max-width:340px;">Consultoria em segurança da informação com metodologia baseada em CIS Controls v8.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <a href="/servicos.html">Serviços</a>
+        <a href="/sobre.html">Sobre</a>
+        <a href="/blog/">Blog</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="mailto:contato@castanharosecurity.com.br">contato@castanharosecurity.com.br</a>
+        <a href="https://www.linkedin.com/company/castanharosecurity" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/castanharosecurity" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Castanharo Security. Todos os direitos reservados.</span>
+      <span>São Paulo — SP, Brasil</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const toggle = document.getElementById('navToggle');
+  const nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>

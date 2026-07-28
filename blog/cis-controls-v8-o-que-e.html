@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CIS Controls v8: o que é e por onde começar sua empresa | Castanharo Security</title>
+<meta name="description" content="Entenda o que é o CIS Controls v8, como funcionam os 18 controles e os Implementation Groups (IG1, IG2, IG3), e por onde uma empresa de médio porte deve começar.">
+<link rel="canonical" href="https://castanharosecurity.com.br/blog/cis-controls-v8-o-que-e.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CIS Controls v8: o que é e por onde começar sua empresa">
+<meta property="og:description" content="Guia direto sobre os 18 controles, os Implementation Groups e como usar o framework num diagnóstico real de segurança.">
+<meta property="og:url" content="https://castanharosecurity.com.br/blog/cis-controls-v8-o-que-e.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "CIS Controls v8: o que é e por onde começar sua empresa",
+  "description": "Guia sobre os 18 controles do CIS Controls v8, os Implementation Groups e como aplicar o framework num diagnóstico real de segurança.",
+  "author": { "@type": "Organization", "name": "Castanharo Security" },
+  "publisher": { "@type": "Organization", "name": "Castanharo Security" },
+  "mainEntityOfPage": "https://castanharosecurity.com.br/blog/cis-controls-v8-o-que-e.html"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="/"><span class="mark"></span>CASTANHARO<span style="color:var(--text-dim)">_SECURITY</span></a>
+    <button class="mobile-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">MENU</button>
+    <nav class="main" id="mainNav">
+      <a href="/">Início</a>
+      <a href="/servicos.html">Serviços</a>
+      <a href="/sobre.html">Sobre</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/servicos.html#contato" class="btn">Solicitar assessment</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="first">
+    <div class="wrap">
+      <article class="post">
+        <div class="post-meta">CIS CONTROLS · 8 MIN DE LEITURA · <time datetime="2026-07-27">27 jul 2026</time></div>
+        <h1>CIS Controls v8: o que é e por onde começar sua empresa</h1>
+        <p class="lede">Se você já pesquisou sobre segurança da informação, provavelmente esbarrou em uma sopa de siglas — ISO 27001, NIST, LGPD, SOC 2. O CIS Controls v8 é diferente dos demais em um ponto prático: ele nasceu para ser aplicado, não só auditado. Este artigo explica o que ele é, como está organizado e por onde uma empresa de médio porte deve realmente começar.</p>
+
+        <h2>O que é o CIS Controls</h2>
+        <p>O CIS Controls é um conjunto de boas práticas de segurança da informação mantido pelo Center for Internet Security, organização sem fins lucrativos dos Estados Unidos. Ele existe desde os anos 2000 e passou por diversas revisões — a versão atual, a 8, foi reorganizada para refletir como as empresas realmente operam hoje: com serviços em nuvem, trabalho remoto e dispositivos móveis, não apenas servidores dentro de um data center próprio.</p>
+        <p>Diferente de normas mais amplas como a ISO 27001, que trata de gestão de segurança como um todo (processos, papéis, cultura), o CIS Controls é mais objetivo: ele lista o que fazer, na prática, para reduzir os riscos mais comuns — e nessa objetividade está a maior parte do seu valor para uma empresa que está começando a estruturar segurança agora.</p>
+
+        <h2>Os 18 controles, em poucas palavras</h2>
+        <p>A versão 8 organiza a segurança em 18 controles, agrupados por tipo de ativo — dispositivos, software, dados, usuários e rede — em vez de por departamento ou função, como versões antigas faziam. Isso importa porque reflete melhor uma empresa moderna: um mesmo dado sensível pode passar por um notebook, um serviço em nuvem, uma API e o celular de um colaborador, tudo no mesmo dia.</p>
+        <p>Alguns exemplos de controles que costumam gerar mais impacto logo no início: <strong>Inventário de Ativos</strong> (você não protege o que não sabe que existe), <strong>Gestão de Contas e Controle de Acesso</strong> (quem tem acesso a quê, e por quê), <strong>Gestão de Vulnerabilidades</strong> (varredura recorrente, não pontual) e <strong>Proteção de Dados</strong> (criptografia e classificação, especialmente relevante sob a LGPD).</p>
+
+        <h2>Implementation Groups: nem toda empresa precisa do mesmo nível</h2>
+        <p>Um dos pontos mais úteis — e menos conhecidos — do CIS Controls v8 é a divisão em três Implementation Groups, ou IGs:</p>
+        <ul>
+          <li><strong>IG1</strong> — higiene cibernética básica. Indicado para empresas menores, com equipe de TI enxuta e recursos limitados. É o piso mínimo que qualquer empresa deveria ter, independente do setor.</li>
+          <li><strong>IG2</strong> — para empresas com mais complexidade operacional ou que lidam com dados sensíveis (dados de saúde, biométricos, financeiros). Adiciona controles de monitoramento e resposta mais sofisticados.</li>
+          <li><strong>IG3</strong> — voltado a organizações que são alvo de ataques direcionados e sofisticados, como infraestrutura crítica ou grandes instituições financeiras.</li>
+        </ul>
+        <p>Na prática, isso evita um erro comum: tentar implementar controles de nível bancário em uma empresa de 50 funcionários — o que costuma travar o projeto por falta de orçamento e equipe — ou, no sentido contrário, tratar dado sensível com o mesmo descaso de um dado qualquer só porque a empresa é pequena.</p>
+
+        <h2>Por que isso importa também para a LGPD</h2>
+        <p>A LGPD não prescreve controles técnicos específicos — ela exige "medidas de segurança técnicas e administrativas aptas a proteger os dados pessoais". Isso é, propositalmente, vago. O CIS Controls v8 preenche essa lacuna: ele dá uma lista concreta de medidas que, quando implementadas, sustentam o argumento de que a empresa adotou práticas reconhecidas de mercado — algo relevante tanto para prevenção quanto para uma eventual resposta a incidente ou fiscalização.</p>
+
+        <h2>Por onde começar, na prática</h2>
+        <p>Se sua empresa ainda não tem nada estruturado, o caminho mais eficiente não é tentar implementar os 18 controles de uma vez. É:</p>
+        <ul>
+          <li>Fazer um diagnóstico de maturidade atual frente aos controles de IG1 — geralmente revela lacunas básicas (inventário desatualizado, contas de ex-funcionários ainda ativas, backup nunca testado) que custam pouco para corrigir e reduzem risco de forma desproporcional ao esforço.</li>
+          <li>Priorizar pelo risco real do seu negócio, não pela ordem numérica dos controles — dado biométrico ou de saúde, por exemplo, empurra alguns controles de IG1 para IG2 mesmo em empresa pequena.</li>
+          <li>Tratar isso como processo contínuo, não projeto com data de término — o próprio CIS reforça que segurança é ciclo de revisão, não checklist único.</li>
+        </ul>
+
+        <h2>Conclusão</h2>
+        <p>O CIS Controls v8 não é a única forma de estruturar segurança, mas é uma das mais aplicáveis para empresas que precisam de resultado prático — não só de um documento de política guardado em uma pasta. Se você está avaliando por onde começar, um bom primeiro passo é um assessment estruturado contra esses 18 controles, calibrado ao seu porte e ao tipo de dado que sua empresa trata.</p>
+
+        <div class="card" style="margin-top:2.5em;">
+          <h3>Quer ver onde sua empresa está hoje?</h3>
+          <p>Fazemos um assessment de maturidade baseado nos 18 Controles CIS v8, com plano de ação priorizado por risco real.</p>
+          <a href="/servicos.html#contato" class="btn">Solicitar assessment</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Castanharo Security</h4>
+        <p style="max-width:340px;">Consultoria em segurança da informação com metodologia baseada em CIS Controls v8.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <a href="/servicos.html">Serviços</a>
+        <a href="/sobre.html">Sobre</a>
+        <a href="/blog/">Blog</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="mailto:contato@castanharosecurity.com.br">contato@castanharosecurity.com.br</a>
+        <a href="https://www.linkedin.com/company/castanharosecurity" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/castanharosecurity" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Castanharo Security. Todos os direitos reservados.</span>
+      <span>São Paulo — SP, Brasil</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const toggle = document.getElementById('navToggle');
+  const nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>

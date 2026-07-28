@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Castanharo Security</title>
+<meta name="description" content="Artigos sobre segurança da informação, CIS Controls v8, pentest e LGPD para empresas que querem entender e reduzir seus riscos reais.">
+<link rel="canonical" href="https://castanharosecurity.com.br/blog/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="/"><span class="mark"></span>CASTANHARO<span style="color:var(--text-dim)">_SECURITY</span></a>
+    <button class="mobile-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">MENU</button>
+    <nav class="main" id="mainNav">
+      <a href="/">Início</a>
+      <a href="/servicos.html">Serviços</a>
+      <a href="/sobre.html">Sobre</a>
+      <a href="/blog/" class="active">Blog</a>
+      <a href="/servicos.html#contato" class="btn">Solicitar assessment</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="first">
+    <div class="wrap">
+      <div class="eyebrow">Blog</div>
+      <h1>Segurança explicada sem enrolação</h1>
+      <p class="lede" style="max-width:600px;">Artigos práticos sobre CIS Controls, pentest, LGPD e governança — escritos para quem decide, não só para quem já é da área.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid-3">
+      <div class="post-card">
+        <div class="post-meta">CIS CONTROLS · 8 MIN DE LEITURA</div>
+        <h3><a href="/blog/cis-controls-v8-o-que-e.html">CIS Controls v8: o que é e por onde começar sua empresa</a></h3>
+        <p>Um guia direto sobre os 18 controles, os Implementation Groups e como usar o framework num diagnóstico real.</p>
+        <a href="/blog/cis-controls-v8-o-que-e.html" class="mono" style="color:var(--accent); font-size:.85rem;">Ler artigo →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Castanharo Security</h4>
+        <p style="max-width:340px;">Consultoria em segurança da informação com metodologia baseada em CIS Controls v8.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <a href="/servicos.html">Serviços</a>
+        <a href="/sobre.html">Sobre</a>
+        <a href="/blog/">Blog</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="mailto:contato@castanharosecurity.com.br">contato@castanharosecurity.com.br</a>
+        <a href="https://www.linkedin.com/company/castanharosecurity" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/castanharosecurity" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Castanharo Security. Todos os direitos reservados.</span>
+      <span>São Paulo — SP, Brasil</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const toggle = document.getElementById('navToggle');
+  const nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>
